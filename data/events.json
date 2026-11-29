@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:15:59+00:00",
+ "generated_at": "2026-11-29T07:49:21+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
@@ -8,7 +8,7 @@
    "items": 10,
    "matched_metal": 1,
    "dropped_screen": 0,
-   "new": 1
+   "new": 0
   },
   {
    "source": "northernminer",
@@ -16,7 +16,7 @@
    "items": 20,
    "matched_metal": 8,
    "dropped_screen": 6,
-   "new": 2
+   "new": 0
   },
   {
    "source": "australianmining",
@@ -40,7 +40,7 @@
    "items": 36,
    "matched_metal": 15,
    "dropped_screen": 11,
-   "new": 2
+   "new": 0
   },
   {
    "source": "ita",

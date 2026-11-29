@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "as_of": "2026-11-27",
-  "generated_at": "2026-11-28T08:15:59+00:00",
+  "generated_at": "2026-11-29T07:49:21+00:00",
   "note": "交易所公开库存：LME 经 westmetall 公开镜像；SHFE 取官网每日仓单。仅公开数据。",
   "sources": {
     "LME": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_{M}_stock",
