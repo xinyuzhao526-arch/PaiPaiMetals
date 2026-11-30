@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated_at": "2026-11-23T08:18:28",
+ "generated_at": "2026-11-30T09:03:48",
  "window_days": 45,
- "count": 10,
+ "count": 15,
  "report": {
   "track_rows": 154,
   "stale": {
@@ -200,6 +200,161 @@
    "period_news": "quarter",
    "period_mismatch": true,
    "reason": "【期间不可比：新闻 quarter vs 行内 annual】 新闻披露 267,600 tonnes（kt 口径），与「Pilgangoora SC」对得上；不能直接替换，只作进展参考；确需按新闻改数请加 --force"
+  },
+  {
+   "id": "chg-6d9ee5389a",
+   "kind": "changes_draft",
+   "metal": "Cu",
+   "section": "CHANGES",
+   "target": "Ero Copper temporarily suspends mining and processing at Tucumã",
+   "suggested": null,
+   "period": "2026-11-27",
+   "source": "mining-technology",
+   "url": "https://www.mining-technology.com/news/ero-copper-suspends-mining-processing-tucuma/",
+   "row": {
+    "id": "auto-6d9ee5389a",
+    "when": "2026-11",
+    "title": "Ero Copper temporarily suspends mining and processing at Tucumã",
+    "desc": "Ero Copper has temporarily suspended all mining and processing operations at its Tucumã Operation in Brazil, following a directive from the Pará State Environme",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（mining-technology），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "mining-technology 原文",
+      "url": "https://www.mining-technology.com/news/ero-copper-suspends-mining-processing-tucuma/"
+     }
+    ],
+    "d": "2026-11-27"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
+  },
+  {
+   "id": "chg-4623a70cc8",
+   "kind": "changes_draft",
+   "metal": "PbZn",
+   "section": "CHANGES",
+   "target": "Nyrstar halts Dutch zinc smelter over energy costs",
+   "suggested": null,
+   "period": "2026-11-27",
+   "source": "northernminer",
+   "url": "https://www.northernminer.com/news/nyrstar-halts-dutch-zinc-smelter-over-energy-costs/1003898353/",
+   "row": {
+    "id": "auto-4623a70cc8",
+    "when": "2026-11",
+    "title": "Nyrstar halts Dutch zinc smelter over energy costs",
+    "desc": "Zinc and lead producer Nyrstar is to halt production at its Budel zinc smelter in the Netherlands on Nov. 30 as rising energy costs make... The post Nyrstar hal",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（northernminer），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "northernminer 原文",
+      "url": "https://www.northernminer.com/news/nyrstar-halts-dutch-zinc-smelter-over-energy-costs/1003898353/"
+     }
+    ],
+    "d": "2026-11-27"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
+  },
+  {
+   "id": "chg-09e9eabe27",
+   "kind": "changes_draft",
+   "metal": "Cu",
+   "section": "CHANGES",
+   "target": "Ero Copper halts Brazil mine after water overflows",
+   "suggested": null,
+   "period": "2026-11-27",
+   "source": "mining.com",
+   "url": "https://www.mining.com/ero-copper-halts-brazil-mine-after-water-overflows/",
+   "row": {
+    "id": "auto-09e9eabe27",
+    "when": "2026-11",
+    "title": "Ero Copper halts Brazil mine after water overflows",
+    "desc": "Operations will resume after the local environmental agency reviews and approves a final cleanup plan developed by Ero.",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（mining.com），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "mining.com 原文",
+      "url": "https://www.mining.com/ero-copper-halts-brazil-mine-after-water-overflows/"
+     }
+    ],
+    "d": "2026-11-27"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
+  },
+  {
+   "id": "chg-05be54c920",
+   "kind": "changes_draft",
+   "metal": "PbZn",
+   "section": "CHANGES",
+   "target": "Nyrstar to halt production at Dutch zinc smelter",
+   "suggested": null,
+   "period": "2026-11-26",
+   "source": "mining.com",
+   "url": "https://www.mining.com/nyrstar-to-halt-production-at-dutch-zinc-smelter/",
+   "row": {
+    "id": "auto-05be54c920",
+    "when": "2026-11",
+    "title": "Nyrstar to halt production at Dutch zinc smelter",
+    "desc": "The halt is in response to significant increases in the site’s energy costs, the company said.",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（mining.com），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "mining.com 原文",
+      "url": "https://www.mining.com/nyrstar-to-halt-production-at-dutch-zinc-smelter/"
+     }
+    ],
+    "d": "2026-11-26"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
+  },
+  {
+   "id": "chg-8777fb0a7f",
+   "kind": "changes_draft",
+   "metal": "Fe",
+   "section": "CHANGES",
+   "target": "Vale to resume operations at Viga iron ore mine",
+   "suggested": null,
+   "period": "2026-11-24",
+   "source": "mining.com",
+   "url": "https://www.mining.com/vale-to-resume-operations-at-viga-iron-ore-mine/",
+   "row": {
+    "id": "auto-8777fb0a7f",
+    "when": "2026-11",
+    "title": "Vale to resume operations at Viga iron ore mine",
+    "desc": "Production at the Brazilian mine has been halted since January 2026 due to water overflows.",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（mining.com），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "mining.com 原文",
+      "url": "https://www.mining.com/vale-to-resume-operations-at-viga-iron-ore-mine/"
+     }
+    ],
+    "d": "2026-11-24"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
   },
   {
    "id": "chg-0137e363f6",
