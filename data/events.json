@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:13:51+00:00",
+ "generated_at": "2026-12-06T07:58:35+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
@@ -8,15 +8,15 @@
    "items": 10,
    "matched_metal": 2,
    "dropped_screen": 1,
-   "new": 1
+   "new": 0
   },
   {
    "source": "northernminer",
    "ok": true,
    "items": 20,
-   "matched_metal": 4,
+   "matched_metal": 5,
    "dropped_screen": 3,
-   "new": 0
+   "new": 1
   },
   {
    "source": "australianmining",
@@ -51,10 +51,31 @@
    "new": 0
   }
  ],
- "count": 133,
+ "count": 134,
  "pending": 0,
- "auto": 132,
+ "auto": 133,
  "events": [
+  {
+   "id": "0e735689a5417bee",
+   "when": "2026-12-05",
+   "d": "2026-12-05",
+   "metals": [
+    "Cu"
+   ],
+   "title": "Barrick halts Reko Diq after eight workers killed",
+   "desc": "Barrick Mining (TSX: ABX; NYSE: B) has suspended all operations at its Reko Diq copper-gold project in southwestern Pakistan after eight workers were killed in... The post Barrick halts Reko Diq after eight workers kille",
+   "tag": "供给扰动",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/"
+    }
+   ],
+   "first_seen": "2026-12-06T07:58:35+00:00"
+  },
   {
    "id": "d2a1a4ab787438ff",
    "when": "2026-12-04",
@@ -2998,6 +3019,6 @@
  ],
  "zh_coverage": {
   "translated": 59,
-  "total": 133
+  "total": 134
  }
 }
