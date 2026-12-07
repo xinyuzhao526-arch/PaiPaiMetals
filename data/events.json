@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:58:35+00:00",
+ "generated_at": "2026-12-07T08:45:39+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
@@ -16,15 +16,15 @@
    "items": 20,
    "matched_metal": 5,
    "dropped_screen": 3,
-   "new": 1
+   "new": 0
   },
   {
    "source": "australianmining",
    "ok": true,
    "items": 5,
-   "matched_metal": 1,
-   "dropped_screen": 1,
-   "new": 0
+   "matched_metal": 3,
+   "dropped_screen": 2,
+   "new": 1
   },
   {
    "source": "im-mining",
@@ -51,10 +51,31 @@
    "new": 0
   }
  ],
- "count": 134,
+ "count": 135,
  "pending": 0,
- "auto": 133,
+ "auto": 134,
  "events": [
+  {
+   "id": "c7c11bb18d0a0564",
+   "when": "2026-12-06",
+   "d": "2026-12-06",
+   "metals": [
+    "Fe"
+   ],
+   "title": "Red Hill expands Pilbara iron ore royalties in $4.2m deal",
+   "desc": "Image: Parilov / stock.adobe.com Red Hill Minerals has entered into a binding agreement to acquire a one per cent iron ore royalty covering approximately 176 million tonnes of resources in Western Australia’s West Pilbar",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "australianmining",
+   "links": [
+    {
+     "label": "australianmining 原文",
+     "url": "https://www.australianmining.com.au/red-hill-expands-pilbara-iron-ore-royalties-in-4-2m-deal/"
+    }
+   ],
+   "first_seen": "2026-12-07T08:45:39+00:00"
+  },
   {
    "id": "0e735689a5417bee",
    "when": "2026-12-05",
@@ -3019,6 +3040,6 @@
  ],
  "zh_coverage": {
   "translated": 59,
-  "total": 134
+  "total": 135
  }
 }
