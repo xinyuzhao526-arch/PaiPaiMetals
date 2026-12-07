@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T09:03:48",
+ "generated_at": "2026-12-07T09:00:06",
  "window_days": 45,
- "count": 15,
+ "count": 16,
  "report": {
   "track_rows": 154,
   "stale": {
@@ -200,6 +200,37 @@
    "period_news": "quarter",
    "period_mismatch": true,
    "reason": "【期间不可比：新闻 quarter vs 行内 annual】 新闻披露 267,600 tonnes（kt 口径），与「Pilgangoora SC」对得上；不能直接替换，只作进展参考；确需按新闻改数请加 --force"
+  },
+  {
+   "id": "chg-0f44b009ed",
+   "kind": "changes_draft",
+   "metal": "Cu",
+   "section": "CHANGES",
+   "target": "Barrick halts Reko Diq after eight workers killed",
+   "suggested": null,
+   "period": "2026-12-05",
+   "source": "northernminer",
+   "url": "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/",
+   "row": {
+    "id": "auto-0f44b009ed",
+    "when": "2026-12",
+    "title": "Barrick halts Reko Diq after eight workers killed",
+    "desc": "Barrick Mining (TSX: ABX; NYSE: B) has suspended all operations at its Reko Diq copper-gold project in southwestern Pakistan after eight workers were killed in.",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（northernminer），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "northernminer 原文",
+      "url": "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/"
+     }
+    ],
+    "d": "2026-12-05"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
   },
   {
    "id": "chg-6d9ee5389a",
