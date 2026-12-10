@@ -74,7 +74,9 @@
      "url": "https://www.mining-technology.com/news/albemarle-abandons-kemerton-restart-lithium-prices/"
     }
    ],
-   "first_seen": "2026-12-09T11:50:17+00:00"
+   "first_seen": "2026-12-09T11:50:17+00:00",
+   "title_zh": "雅保放弃重启 Kemerton 锂加工厂",
+   "summary_zh": "雅保确认不会恢复西澳 Kemerton 氢氧化锂工厂运营，锂价低迷使其继续停摆。"
   },
   {
    "id": "43bfb57574fb2c31",
@@ -95,7 +97,9 @@
      "url": "https://www.mining-technology.com/news/phoenix-metals-to-acquire-grizzly-land-claims/"
     }
    ],
-   "first_seen": "2026-12-09T11:50:17+00:00"
+   "first_seen": "2026-12-09T11:50:17+00:00",
+   "title_zh": "Phoenix Metals 收购 Grizzly 不列颠哥伦比亚探矿权",
+   "summary_zh": "Phoenix Metals 同意从 Grizzly Discoveries 收购 7,482 公顷矿权，紧邻其 Greenwood 项目。"
   },
   {
    "id": "ae1839d3983804a3",
@@ -116,7 +120,9 @@
      "url": "https://www.mining.com/albemarle-pulls-plug-on-kemerton-lithium-refinery-restart/"
     }
    ],
-   "first_seen": "2026-12-09T11:50:17+00:00"
+   "first_seen": "2026-12-09T11:50:17+00:00",
+   "title_zh": "雅保终止 Kemerton 锂炼厂重启计划",
+   "summary_zh": "因市场疲弱，雅保计提最多 26 亿美元重组费用，西澳 Kemerton 维持停产。"
   },
   {
    "id": "f62cfa7c2faff6cb",
@@ -138,7 +144,9 @@
      "url": "https://www.mining.com/latin-metals-lands-42-6-million-peru-copper-deal-with-minsur/"
     }
    ],
-   "first_seen": "2026-12-08T11:07:59+00:00"
+   "first_seen": "2026-12-08T11:07:59+00:00",
+   "title_zh": "Latin Metals 与 Minsur 达成 4.26 亿美元秘鲁铜矿协议",
+   "summary_zh": "Minsur 可取得 Lacsha 项目全部权益，Latin Metals 保留永久产量权益金。"
   },
   {
    "id": "c7c11bb18d0a0564",
@@ -159,7 +167,9 @@
      "url": "https://www.australianmining.com.au/red-hill-expands-pilbara-iron-ore-royalties-in-4-2m-deal/"
     }
    ],
-   "first_seen": "2026-12-07T08:45:39+00:00"
+   "first_seen": "2026-12-07T08:45:39+00:00",
+   "title_zh": "Red Hill 以 420 万美元扩大皮尔巴拉铁矿权益金",
+   "summary_zh": "Red Hill Minerals 签署约束性协议，收购西澳一处铁矿项目部分权益金。"
   },
   {
    "id": "0e735689a5417bee",
@@ -180,7 +190,9 @@
      "url": "https://www.northernminer.com/news/attack-on-barricks-pakistan-site-leaves-at-least-5-dead/1003898693/"
     }
    ],
-   "first_seen": "2026-12-06T07:58:35+00:00"
+   "first_seen": "2026-12-06T07:58:35+00:00",
+   "title_zh": "巴里克 Reko Diq 项目因 8 名工人死亡全面停工",
+   "summary_zh": "巴里克矿业暂停巴基斯坦 Reko Diq 铜金项目全部作业，事故发生后启动调查。"
   },
   {
    "id": "d2a1a4ab787438ff",
@@ -201,7 +213,9 @@
      "url": "https://www.mining-technology.com/news/lifezone-kobold-to-explore-musongati-project/"
     }
    ],
-   "first_seen": "2026-12-05T08:13:51+00:00"
+   "first_seen": "2026-12-05T08:13:51+00:00",
+   "title_zh": "Lifezone 与 KoBold 合作勘探布隆迪 Musongati 镍矿",
+   "summary_zh": "双方拟设立合资公司，推进布隆迪 Musongati 镍项目勘探。"
   },
   {
    "id": "5906a2c287c0ef9d",
@@ -222,7 +236,9 @@
      "url": "https://www.mining.com/chile-reinstates-key-permit-for-3-5b-collahuasi-expansion/"
     }
    ],
-   "first_seen": "2026-12-04T01:21:20+00:00"
+   "first_seen": "2026-12-04T01:21:20+00:00",
+   "title_zh": "智利恢复 Collahuasi 35 亿美元扩建关键许可",
+   "summary_zh": "环境许可获续期，为矿山取得海水供应、扭转产量下滑铺路。"
   },
   {
    "id": "bb8658bbabbc2345",
@@ -244,7 +260,9 @@
      "url": "https://www.mining-technology.com/news/dangote-to-invest-15bn-african-copper-bauxite/"
     }
    ],
-   "first_seen": "2026-12-02T21:52:19+00:00"
+   "first_seen": "2026-12-02T21:52:19+00:00",
+   "title_zh": "丹格特集团拟投 150 亿美元进入非洲铜与铝土矿",
+   "summary_zh": "丹格特集团计划大举投资采矿，重点为非洲铜与铝土矿项目。"
   },
   {
    "id": "360ba3bd02c97b6f",
@@ -265,7 +283,9 @@
      "url": "https://www.northernminer.com/news/acg-closes-220m-deal-for-norwegian-copper-assets/1003898567/"
     }
    ],
-   "first_seen": "2026-12-02T21:52:19+00:00"
+   "first_seen": "2026-12-02T21:52:19+00:00",
+   "title_zh": "ACG 完成 2.2 亿美元收购挪威铜资产",
+   "summary_zh": "ACG Metals 以 2.2 亿美元全股票方式完成对 Blue Moon Metals 旗下挪威铜资产的收购。"
   },
   {
    "id": "34ae0fef736925e1",
@@ -286,7 +306,9 @@
      "url": "https://www.mining.com/acg-closes-220-million-acquisition-of-blue-moon-norway/"
     }
    ],
-   "first_seen": "2026-12-02T21:52:19+00:00"
+   "first_seen": "2026-12-02T21:52:19+00:00",
+   "title_zh": "ACG 完成对 Blue Moon Norway 的 2.2 亿美元收购",
+   "summary_zh": "ACG 再添一座大型铜项目，预计年产约 5 万吨铜当量。"
   },
   {
    "id": "f88f2560399bfb4c",
@@ -307,7 +329,9 @@
      "url": "https://www.mining-technology.com/news/element-29-three-year-access-flor-de-cobre/"
     }
    ],
-   "first_seen": "2026-12-01T16:27:18+00:00"
+   "first_seen": "2026-12-01T16:27:18+00:00",
+   "title_zh": "Element 29 取得秘鲁 Flor de Cobre 三年地表准入",
+   "summary_zh": "加拿大勘探商 Element 29 Resources 就 Flor de Cobre 项目达成三年期地表准入协议。"
   },
   {
    "id": "9cf14029ccd9add0",
@@ -328,7 +352,9 @@
      "url": "https://im-mining.com/2026/11/30/phase-two-of-rosh-pinah-solar-park-reaches-commercial-operation/"
     }
    ],
-   "first_seen": "2026-12-01T16:27:18+00:00"
+   "first_seen": "2026-12-01T16:27:18+00:00",
+   "title_zh": "Rosh Pinah 光伏二期投入商业运营",
+   "summary_zh": "Rosh Pinah Zinc 与 Appian、Emesco 宣布纳米比亚光伏二期投运，为锌矿供电。"
   },
   {
    "id": "d0b4cabbc3fd6f86",
@@ -349,7 +375,9 @@
      "url": "https://www.mining.com/eu-pushes-mmg-anglo-nickel-deal-deadline-to-jan-27/"
     }
    ],
-   "first_seen": "2026-12-01T16:27:18+00:00"
+   "first_seen": "2026-12-01T16:27:18+00:00",
+   "title_zh": "欧盟将五矿资源与英美资源镍交易审查期延至 1 月 27 日",
+   "summary_zh": "这笔 5 亿美元收购因中资控制镍铁供应，面临欧盟审查，期限再度后延。"
   },
   {
    "id": "6cf2c3e39c5c3b25",
@@ -370,7 +398,9 @@
      "url": "https://www.australianmining.com.au/inside-bhps-27-billion-plan-to-transform-south-australian-copper/"
     }
    ],
-   "first_seen": "2026-11-30T08:50:03+00:00"
+   "first_seen": "2026-11-30T08:50:03+00:00",
+   "title_zh": "必和必拓 270 亿美元重塑南澳铜业务",
+   "summary_zh": "必和必拓计划在南澳铜矿带投入最多 270 亿美元，扩大 Olympic Dam 等资产产出。"
   },
   {
    "id": "f7c537ed3fcb39ef",
@@ -391,7 +421,9 @@
      "url": "https://www.mining-technology.com/news/ero-copper-suspends-mining-processing-tucuma/"
     }
    ],
-   "first_seen": "2026-11-28T08:15:59+00:00"
+   "first_seen": "2026-11-28T08:15:59+00:00",
+   "title_zh": "Ero Copper 暂停巴西 Tucumã 采矿与加工",
+   "summary_zh": "Ero Copper 因故暂停 Tucumã 全部采矿与选矿作业，复产时点待定。"
   },
   {
    "id": "ad953c02d276b6e1",
@@ -412,7 +444,9 @@
      "url": "https://www.northernminer.com/news/rio-tinto-ships-first-simandou-iron-ore-cargo-to-europe/1003898366/"
     }
    ],
-   "first_seen": "2026-11-28T08:15:59+00:00"
+   "first_seen": "2026-11-28T08:15:59+00:00",
+   "title_zh": "力拓发出 Simandou 首船运往欧洲的铁矿石",
+   "summary_zh": "力拓从几内亚 Simandou 项目发出首船欧洲方向铁矿石，标志该项目进入出口阶段。"
   },
   {
    "id": "ce6d3f5c7bfc2f05",
@@ -433,7 +467,9 @@
      "url": "https://www.northernminer.com/news/nyrstar-halts-dutch-zinc-smelter-over-energy-costs/1003898353/"
     }
    ],
-   "first_seen": "2026-11-28T08:15:59+00:00"
+   "first_seen": "2026-11-28T08:15:59+00:00",
+   "title_zh": "Nyrstar 因能源成本关停荷兰锌冶炼厂",
+   "summary_zh": "Nyrstar 将于 11 月 30 日暂停荷兰 Budel 锌冶炼厂生产，主因电价上涨。"
   },
   {
    "id": "f5ee40f64787a290",
@@ -454,7 +490,9 @@
      "url": "https://www.mining.com/entree-mongolia-target-march-31-for-oyu-tolgoi-deal/"
     }
    ],
-   "first_seen": "2026-11-28T08:15:59+00:00"
+   "first_seen": "2026-11-28T08:15:59+00:00",
+   "title_zh": "Entrée 与蒙古将 Oyu Tolgoi 交易期限定在 3 月 31 日",
+   "summary_zh": "争议在于蒙古政府是否取得 Entrée LLC 最多 34% 权益，后者持有 Shivee Tolgoi 相关权益。"
   },
   {
    "id": "b605e28f72ebfedd",
@@ -475,7 +513,9 @@
      "url": "https://www.mining.com/ero-copper-halts-brazil-mine-after-water-overflows/"
     }
    ],
-   "first_seen": "2026-11-28T08:15:59+00:00"
+   "first_seen": "2026-11-28T08:15:59+00:00",
+   "title_zh": "Ero Copper 因溢水暂停巴西矿山",
+   "summary_zh": "当地环保机构审核并通过最终清理方案后，作业方可恢复。"
   },
   {
    "id": "e0762be6f512135d",
@@ -496,7 +536,9 @@
      "url": "https://www.mining.com/nyrstar-to-halt-production-at-dutch-zinc-smelter/"
     }
    ],
-   "first_seen": "2026-11-27T08:55:38+00:00"
+   "first_seen": "2026-11-27T08:55:38+00:00",
+   "title_zh": "Nyrstar 将暂停荷兰锌冶炼厂生产",
+   "summary_zh": "公司称停产源于该厂能源成本大幅上升。"
   },
   {
    "id": "7e4e2dc0327a8f2b",
@@ -517,7 +559,9 @@
      "url": "https://www.mining-technology.com/news/colibri-acquire-sonora-copper-molybdenum-projects/"
     }
    ],
-   "first_seen": "2026-11-26T08:44:33+00:00"
+   "first_seen": "2026-11-26T08:44:33+00:00",
+   "title_zh": "Colibri 签署意向书收购索诺拉铜钼项目",
+   "summary_zh": "Colibri Resource 签署非约束性意向书，拟收购 Mining Americas 的墨西哥子公司。"
   },
   {
    "id": "40e1510cbe5d9bb9",
@@ -538,7 +582,9 @@
      "url": "https://www.mining-technology.com/news/empower-lithium-offtake-deal-glencore/"
     }
    ],
-   "first_seen": "2026-11-25T08:57:59+00:00"
+   "first_seen": "2026-11-25T08:57:59+00:00",
+   "title_zh": "Empower 与嘉能可签署锂承购协议",
+   "summary_zh": "美国 Empower EIT 签署约束性协议，向嘉能可供应最多 10 万吨锂产品。"
   },
   {
    "id": "4918597f166fb829",
@@ -559,7 +605,9 @@
      "url": "https://www.australianmining.com.au/core-lithiums-finniss-restart-delivers-first-spodumene-shipment/"
     }
    ],
-   "first_seen": "2026-11-25T08:57:59+00:00"
+   "first_seen": "2026-11-25T08:57:59+00:00",
+   "title_zh": "Core Lithium 的 Finniss 复产发出首批锂精矿",
+   "summary_zh": "Core Lithium 将从重启后的 Finniss 项目装运首批锂辉石精矿。"
   },
   {
    "id": "3d5a175eb3b5ae87",
@@ -580,7 +628,9 @@
      "url": "https://www.mining.com/vale-to-resume-operations-at-viga-iron-ore-mine/"
     }
    ],
-   "first_seen": "2026-11-25T08:57:59+00:00"
+   "first_seen": "2026-11-25T08:57:59+00:00",
+   "title_zh": "淡水河谷 Viga 铁矿将复产",
+   "summary_zh": "该巴西矿山自 2026 年 1 月因溢水停产，现准备恢复生产。"
   },
   {
    "id": "44c0e7b2d138f363",
@@ -601,7 +651,9 @@
      "url": "https://www.australianmining.com.au/bhp-maps-out-major-copper-sa-expansion-strategy/"
     }
    ],
-   "first_seen": "2026-11-24T10:14:31+00:00"
+   "first_seen": "2026-11-24T10:14:31+00:00",
+   "title_zh": "必和必拓规划南澳铜业务大规模扩张",
+   "summary_zh": "扩张涉及 Olympic Dam、Carrapateena 与 Prominent Hill 一系列一体化项目。"
   },
   {
    "id": "400351e2293609da",
@@ -622,7 +674,9 @@
      "url": "https://www.mining-technology.com/news/copper-one-to-acquire-quatum-project/"
     }
    ],
-   "first_seen": "2026-11-24T10:14:31+00:00"
+   "first_seen": "2026-11-24T10:14:31+00:00",
+   "title_zh": "Copper One 同意收购加拿大 Quatum 铜项目",
+   "summary_zh": "Copper One Resources 签署选择权协议，拟取得 Quatum 铜项目 100% 权益。"
   },
   {
    "id": "82bb2804d713190a",
@@ -643,7 +697,9 @@
      "url": "https://www.mining.com/canadian-copper-sees-expansion-opportunites-in-new-brunswick/"
     }
    ],
-   "first_seen": "2026-11-24T10:14:31+00:00"
+   "first_seen": "2026-11-24T10:14:31+00:00",
+   "title_zh": "Canadian Copper 看好新不伦瑞克扩张机会",
+   "summary_zh": "Murray Brook 以西发现宽厚铜矿段，或扩大 Caribou 选厂处理规模。"
   },
   {
    "id": "5b5aa6a900150220",
@@ -664,7 +720,9 @@
      "url": "https://www.northernminer.com/news/us-copper-booked-for-china-as-tariff-bet-unwinds/1003898084/"
     }
    ],
-   "first_seen": "2026-11-21T07:34:08+00:00"
+   "first_seen": "2026-11-21T07:34:08+00:00",
+   "title_zh": "关税押注逆转，美国铜转向中国",
+   "summary_zh": "贸易商已预订约 3 万至 10 万吨精炼铜，从美国西海岸发往中国。"
   },
   {
    "id": "eea0ba59ceb58c62",
@@ -685,7 +743,9 @@
      "url": "https://www.mining.com/copper-price-sinks-into-bear-market-erasing-2026-gains-in-worst-week-of-the-year/"
     }
    ],
-   "first_seen": "2026-11-21T07:34:08+00:00"
+   "first_seen": "2026-11-21T07:34:08+00:00",
+   "title_zh": "铜价跌入熊市，单周抹去 2026 年全部涨幅",
+   "summary_zh": "Benchmark 认为 AI 对铜的拉动被高估，美国关税押注囤积的库存回流市场。"
   },
   {
    "id": "f713fc4e8c42cff9",
@@ -706,7 +766,9 @@
      "url": "https://www.mining-technology.com/news/helix-acquire-five-pilbara-exploration-tenements/"
     }
    ],
-   "first_seen": "2026-11-19T07:45:17+00:00"
+   "first_seen": "2026-11-19T07:45:17+00:00",
+   "title_zh": "Helix 签署收购皮尔巴拉五个探矿权协议",
+   "summary_zh": "Helix Resources 签署约束性协议，拟取得五个金矿探矿权 100% 权益。"
   },
   {
    "id": "31f35d86f004bf17",
@@ -727,7 +789,9 @@
      "url": "https://www.mining-technology.com/news/hindustan-zinc-8-5bn-expansion-double-metal/"
     }
    ],
-   "first_seen": "2026-11-19T07:45:17+00:00"
+   "first_seen": "2026-11-19T07:45:17+00:00",
+   "title_zh": "印度锌业批准 85 亿美元扩产计划",
+   "summary_zh": "Vedanta 旗下 Hindustan Zinc 董事会批准约 85 亿美元资本开支，目标金属产量翻倍。"
   },
   {
    "id": "98ee262125ac43a9",
@@ -748,7 +812,9 @@
      "url": "https://www.mining.com/copper-price-craters-as-ai-tariff-trades-unwind-and-asia-copper-week-hears-of-recessionary-like-demand/"
     }
    ],
-   "first_seen": "2026-11-19T07:45:17+00:00"
+   "first_seen": "2026-11-19T07:45:17+00:00",
+   "title_zh": "AI 与关税交易退潮，铜价重挫令头部矿商一月蒸发 1,860 亿美元",
+   "summary_zh": "德鲁肯米勒已转做空，亚洲铜周反馈需求疲弱，但中国买盘仍在。"
   },
   {
    "id": "3feda740f0c4933c",
@@ -770,7 +836,9 @@
      "url": "https://www.mining.com/critical-mineral-shortages-threaten-ais-next-growth-wave-report/"
     }
    ],
-   "first_seen": "2026-11-19T07:45:17+00:00"
+   "first_seen": "2026-11-19T07:45:17+00:00",
+   "title_zh": "关键矿产短缺或拖累 AI 下一轮扩张",
+   "summary_zh": "Global X 警告铜、锂与稀土的供应缺口可能放慢数据中心建设并推高成本。"
   },
   {
    "id": "b2231032bd04d3b7",
@@ -791,7 +859,9 @@
      "url": "https://www.mining.com/brazil-pushes-back-on-eu-review-of-anglo-american-nickel-deal/"
     }
    ],
-   "first_seen": "2026-11-19T07:45:17+00:00"
+   "first_seen": "2026-11-19T07:45:17+00:00",
+   "title_zh": "巴西质疑欧盟审查英美资源镍交易",
+   "summary_zh": "巴西不认可布鲁塞尔对中资收购的管辖权，英美资源则警告其两座镍矿成本承压。"
   },
   {
    "id": "530bcf97acc03482",
@@ -812,7 +882,9 @@
      "url": "https://www.mining-technology.com/news/rio-tinto-to-restart-tiwai-point-line-4/"
     }
    ],
-   "first_seen": "2026-11-18T07:49:58+00:00"
+   "first_seen": "2026-11-18T07:49:58+00:00",
+   "title_zh": "力拓将重启新西兰 Tiwai Point 四号电解线",
+   "summary_zh": "力拓与 Contact Energy 签署三年半供电协议，为重启四号线的支撑。"
   },
   {
    "id": "6d17249c527ab1e5",
@@ -834,7 +906,9 @@
      "url": "https://www.mining-technology.com/news/perseverance-metals-100-stake-voyageur-project/"
     }
    ],
-   "first_seen": "2026-11-18T07:49:58+00:00"
+   "first_seen": "2026-11-18T07:49:58+00:00",
+   "title_zh": "Perseverance Metals 取得密歇根 Voyageur 项目全部权益",
+   "summary_zh": "公司行使选择权，取得 Voyageur 镍铜铂族项目 100% 权益。"
   },
   {
    "id": "5314fcd57f77b5d6",
@@ -855,7 +929,9 @@
      "url": "https://www.northernminer.com/news/canada-widens-tariff-relief-on-chinese-metals/1003897890/"
     }
    ],
-   "first_seen": "2026-11-18T07:49:58+00:00"
+   "first_seen": "2026-11-18T07:49:58+00:00",
+   "title_zh": "加拿大扩大对中国金属产品的关税豁免",
+   "summary_zh": "对本国短缺的钢铁与铝产品扩大关税减免，并延长现有豁免。"
   },
   {
    "id": "b4a7a197c347be22",
@@ -876,7 +952,9 @@
      "url": "https://www.mining.com/druckenmiller-exits-copper-steel-and-chip-stocks-to-buy-gold-miners/"
     }
    ],
-   "first_seen": "2026-11-18T07:49:58+00:00"
+   "first_seen": "2026-11-18T07:49:58+00:00",
+   "title_zh": "德鲁肯米勒清仓铜、钢铁与芯片股，转买金矿",
+   "summary_zh": "最新持仓文件显示其撤出工业金属与半导体，转向黄金矿业。"
   },
   {
    "id": "3be30b55ef1e6a3f",
@@ -897,7 +975,9 @@
      "url": "https://www.australianmining.com.au/29metals-advances-capricorn-copper-restart-plans/"
     }
    ],
-   "first_seen": "2026-11-17T08:17:43+00:00"
+   "first_seen": "2026-11-17T08:17:43+00:00",
+   "title_zh": "29Metals 推进 Capricorn 铜矿复产",
+   "summary_zh": "新长期尾矿库获初步环境批准，昆士兰 Capricorn 铜矿复产更进一步。"
   },
   {
    "id": "77128d517af45495",
@@ -918,7 +998,9 @@
      "url": "https://www.australianmining.com.au/mammoth-secures-major-wa-tungsten-opportunity/"
     }
    ],
-   "first_seen": "2026-11-17T08:17:43+00:00"
+   "first_seen": "2026-11-17T08:17:43+00:00",
+   "title_zh": "Mammoth 取得西澳大型钨矿机会",
+   "summary_zh": "Mammoth Minerals 有条件协议收购 Kilba 钨项目 80% 权益，并配套 158 万美元融资。"
   },
   {
    "id": "732f881ede871694",
@@ -939,7 +1021,9 @@
      "url": "https://www.northernminer.com/news/scotia-metals-targets-hidden-lithium-in-brazils-bahia/1003897876/"
     }
    ],
-   "first_seen": "2026-11-17T08:17:43+00:00"
+   "first_seen": "2026-11-17T08:17:43+00:00",
+   "title_zh": "Scotia Metals 瞄准巴西巴伊亚锂矿",
+   "summary_zh": "公司签署选择权，以 200 万美元收购巴西东北部 Nordestina 锂勘探项目。"
   },
   {
    "id": "1b7dde8c268924af",
@@ -960,7 +1044,9 @@
      "url": "https://www.australianmining.com.au/rio-tinto-breaks-ground-on-weipas-next-chapter/"
     }
    ],
-   "first_seen": "2026-11-16T07:02:18+00:00"
+   "first_seen": "2026-11-16T07:02:18+00:00",
+   "title_zh": "力拓启动 Weipa 下一阶段建设",
+   "summary_zh": "力拓在昆士兰 26 亿美元 Kangwinan 铝土矿项目开工，为 Weipa 扩产铺路。"
   },
   {
    "id": "2b466f8a20cd0da0",
@@ -981,7 +1067,9 @@
      "url": "https://www.australianmining.com.au/igo-to-become-gorilla-golds-largest-shareholder-in-cosmos-deal/"
     }
    ],
-   "first_seen": "2026-11-16T07:02:18+00:00"
+   "first_seen": "2026-11-16T07:02:18+00:00",
+   "title_zh": "IGO 出售 Cosmos 镍项目，将成 Gorilla Gold 第一大股东",
+   "summary_zh": "IGO 以西澳 Cosmos 镍项目换取 Gorilla Gold 19.9% 股权。"
   },
   {
    "id": "ddafc6e2e30d1c3a",
@@ -1002,7 +1090,9 @@
      "url": "https://www.australianmining.com.au/austral-gets-green-light-for-hammer-metals-takeover/"
     }
    ],
-   "first_seen": "2026-11-16T07:02:18+00:00"
+   "first_seen": "2026-11-16T07:02:18+00:00",
+   "title_zh": "Austral 收购 Hammer Metals 获法院批准",
+   "summary_zh": "Austral Resources 的收购方案获联邦法院批准，交易扫清最后障碍。"
   },
   {
    "id": "5b6c0d89beb0e7b8",
@@ -1023,7 +1113,9 @@
      "url": "https://www.northernminer.com/news/freeport-strikes-110m-deal-for-bc-copper-stake/1003897770/"
     }
    ],
-   "first_seen": "2026-11-14T06:52:31+00:00"
+   "first_seen": "2026-11-14T06:52:31+00:00",
+   "title_zh": "自由港以 1.1 亿美元收购不列颠哥伦比亚铜矿权益",
+   "summary_zh": "自由港麦克莫兰同意支付 1.1 亿美元，取得 TDG 旗下铜矿控股权。"
   },
   {
    "id": "dd4f71343cb1fe30",
@@ -1044,7 +1136,9 @@
      "url": "https://www.northernminer.com/news/capstone-cuts-copper-outlook-as-restart-slips/1003897784/"
     }
    ],
-   "first_seen": "2026-11-14T06:52:31+00:00"
+   "first_seen": "2026-11-14T06:52:31+00:00",
+   "title_zh": "Capstone 下调铜产量指引，复产延后",
+   "summary_zh": "Capstone Copper 将年度铜产量指引下限下调 5,000 吨，复产进度慢于预期。"
   },
   {
    "id": "f09ce8e41a85c583",
@@ -1065,7 +1159,9 @@
      "url": "https://www.australianmining.com.au/austral-clears-major-rocklands-hurdle-with-sag-mill-arrival/"
     }
    ],
-   "first_seen": "2026-11-13T07:02:40+00:00"
+   "first_seen": "2026-11-13T07:02:40+00:00",
+   "title_zh": "Austral 的 Rocklands 项目关键设备到位",
+   "summary_zh": "4.75MW 半自磨机运抵 Rocklands 铜项目，项目建设跨过关键节点。"
   },
   {
    "id": "b5dccb70d23f9604",
@@ -1086,7 +1182,9 @@
      "url": "https://www.internationaltin.org/minsur-q3-production-rises-as-prices-boost-profits/?utm_source=rss&utm_medium=rss&utm_campaign=minsur-q3-production-rises-as-prices-boost-profits"
     }
    ],
-   "first_seen": "2026-11-13T07:02:40+00:00"
+   "first_seen": "2026-11-13T07:02:40+00:00",
+   "title_zh": "Minsur 三季度精锡产量增长 3.8%",
+   "summary_zh": "秘鲁锡生产商 Minsur 三季度精炼锡产量同比增长 3.8%，价格上行为利润提供支撑。"
   },
   {
    "id": "e36a6ce3db5d24f3",
@@ -1107,7 +1205,9 @@
      "url": "https://www.mining.com/evermetal-acquires-uk-critical-metals-recycler-advanced-alloys/"
     }
    ],
-   "first_seen": "2026-11-12T07:31:46+00:00"
+   "first_seen": "2026-11-12T07:31:46+00:00",
+   "title_zh": "EverMetal 收购英国关键金属回收商 Advanced Alloys",
+   "summary_zh": "此次收购为其回收网络增加镍、钴及特种金属处理能力。"
   },
   {
    "id": "cb009bab62e7291b",
@@ -1128,7 +1228,9 @@
      "url": "https://www.mining-technology.com/news/arrow-to-acquire-pannawonica-iron-ore/"
     }
    ],
-   "first_seen": "2026-11-11T06:55:18+00:00"
+   "first_seen": "2026-11-11T06:55:18+00:00",
+   "title_zh": "Arrow 取得 Pannawonica 铁矿项目选择权",
+   "summary_zh": "Arrow Minerals 签署约束性协议，获得收购西澳 Pannawonica 铁矿项目的选择权。"
   },
   {
    "id": "ab855b77063f3cf7",
@@ -1149,7 +1251,9 @@
      "url": "https://www.mining-technology.com/news/alphamin-tin-supply-nathan-trotter/"
     }
    ],
-   "first_seen": "2026-11-11T06:55:18+00:00"
+   "first_seen": "2026-11-11T06:55:18+00:00",
+   "title_zh": "Alphamin 与 Nathan Trotter 签署锡供应协议",
+   "summary_zh": "Alphamin Resources 将刚果（金）Bisie 矿区部分锡精矿产量供应给 Nathan Trotter。"
   },
   {
    "id": "56a262b19095ec95",
@@ -1263,7 +1367,9 @@
      "url": "https://www.northernminer.com/news/codelco-faces-production-scandal-tailings-probe/1003897486/"
     }
    ],
-   "first_seen": "2026-11-07T06:28:15+00:00"
+   "first_seen": "2026-11-07T06:28:15+00:00",
+   "title_zh": "Codelco 曝产量高报与尾矿调查",
+   "summary_zh": "Codelco 披露铜产量高报 4.21 万吨，同日 Andina 因尾矿泄漏停产接受调查。"
   },
   {
    "id": "896d9899d79335b8",
@@ -1284,7 +1390,9 @@
      "url": "https://im-mining.com/2026/11/06/konkolas-nchanga-tailings-leach-plant-to-be-largest-in-africa/"
     }
    ],
-   "first_seen": "2026-11-07T06:28:15+00:00"
+   "first_seen": "2026-11-07T06:28:15+00:00",
+   "title_zh": "Konkola 的 Nchanga 尾矿浸出厂将成非洲最大",
+   "summary_zh": "赞比亚 ZCCM-IH 持股 20.6% 的 Konkola 铜矿推进尾矿浸出项目，建成后为非洲最大。"
   },
   {
    "id": "e4fc734ab773a39a",
@@ -1305,7 +1413,9 @@
      "url": "https://www.australianmining.com.au/aic-mines-clears-path-for-its-next-copper-ambitions/"
     }
    ],
-   "first_seen": "2026-11-06T07:15:41+00:00"
+   "first_seen": "2026-11-06T07:15:41+00:00",
+   "title_zh": "AIC Mines 扫清下一阶段铜扩张障碍",
+   "summary_zh": "股东以压倒性多数支持其收购方案，为后续铜项目扩张铺路。"
   },
   {
    "id": "07b44b2c35ee37a0",
@@ -1326,7 +1436,9 @@
      "url": "https://www.mining-technology.com/news/fluor-proceed-sierra-gorda-grinding-line/"
     }
    ],
-   "first_seen": "2026-11-06T07:15:41+00:00"
+   "first_seen": "2026-11-06T07:15:41+00:00",
+   "title_zh": "福陆推进智利 Sierra Gorda 四号磨矿线",
+   "summary_zh": "福陆获得全面开工通知，承建 Sierra Gorda 第四条磨矿线扩建项目。"
   },
   {
    "id": "b26d7b0e4b17760c",
@@ -1347,7 +1459,9 @@
      "url": "https://www.mining-technology.com/news/freeport-4-5bn-bagdad-project-expansion/"
     }
    ],
-   "first_seen": "2026-11-06T07:15:41+00:00"
+   "first_seen": "2026-11-06T07:15:41+00:00",
+   "title_zh": "自由港拟投 45 亿美元扩建 Bagdad 铜钼矿",
+   "summary_zh": "自由港麦克莫兰计划投资 45 亿美元，扩建并改造亚利桑那 Bagdad 铜钼矿。"
   },
   {
    "id": "89b4e3bc32ba07b5",
@@ -1368,7 +1482,9 @@
      "url": "https://www.northernminer.com/news/chibougamau-offers-central-asia-copper-growth-bmo/1003897434/"
     }
    ],
-   "first_seen": "2026-11-06T07:15:41+00:00"
+   "first_seen": "2026-11-06T07:15:41+00:00",
+   "title_zh": "BMO：Chibougamau 项目为中亚金属提供铜增长",
+   "summary_zh": "Central Asia Metals 新收购的魁北克 Chibougamau 项目铜产量或超此前预期。"
   },
   {
    "id": "46d66b5089c51fab",
@@ -1390,7 +1506,9 @@
      "url": "https://im-mining.com/2026/11/05/pls-awards-pilgangoora-road-upgrade-contract-to-bugarrba-pjv-srg-global/"
     }
    ],
-   "first_seen": "2026-11-06T07:15:41+00:00"
+   "first_seen": "2026-11-06T07:15:41+00:00",
+   "title_zh": "PLS 将 Pilgangoora 道路升级合同授予两家承包商",
+   "summary_zh": "合同授予 Bugarrba PJV 与 SRG Global，用于 Pilgangoora 项目道路升级。"
   },
   {
    "id": "d3e551d9a90459bb",
@@ -1411,7 +1529,9 @@
      "url": "https://www.mining.com/codelco-halts-andina-mine-as-tailings-spill-threaten-river/"
     }
    ],
-   "first_seen": "2026-11-06T07:15:41+00:00"
+   "first_seen": "2026-11-06T07:15:41+00:00",
+   "title_zh": "Codelco 因尾矿泄漏关停 Andina 选厂",
+   "summary_zh": "公司关闭选厂，监管机构调查泄漏，自来水公司启用备用水源。"
   },
   {
    "id": "736b256910a52052",
@@ -1432,7 +1552,9 @@
      "url": "https://www.mining.com/sibanye-cuts-us-output-forecast-after-five-week-strike/"
     }
    ],
-   "first_seen": "2026-11-06T07:15:41+00:00"
+   "first_seen": "2026-11-06T07:15:41+00:00",
+   "title_zh": "Sibanye 五周罢工后下调美国产量指引",
+   "summary_zh": "劳资纠纷冲击铂族金属产出，公司同时权衡芬兰锂项目进度。"
   },
   {
    "id": "5507a33f5ceff399",
@@ -1453,7 +1575,9 @@
      "url": "https://im-mining.com/2026/11/05/fluor-to-act-as-epcm-contractor-for-new-grinding-line-expansion-at-sierra-gorda/"
     }
    ],
-   "first_seen": "2026-11-05T07:14:51+00:00"
+   "first_seen": "2026-11-05T07:14:51+00:00",
+   "title_zh": "福陆担任 Sierra Gorda 新增磨矿线 EPCM 承包商",
+   "summary_zh": "福陆收到设计采购施工管理合同的全面开工通知。"
   },
   {
    "id": "c2557aefe55a27c6",
@@ -1474,7 +1598,9 @@
      "url": "https://www.northernminer.com/news/freeport-approves-4-5b-bagdad-copper-expansion/1003897395/"
     }
    ],
-   "first_seen": "2026-11-05T07:14:51+00:00"
+   "first_seen": "2026-11-05T07:14:51+00:00",
+   "title_zh": "自由港批准 45 亿美元 Bagdad 铜矿扩建",
+   "summary_zh": "自由港麦克莫兰批准亚利桑那 Bagdad 铜矿 45 亿美元扩建项目。"
   },
   {
    "id": "b02266fe44983e46",
@@ -1495,7 +1621,9 @@
      "url": "https://www.northernminer.com/news/friedlands-ivanhoe-slashes-copper-outlook-again/1003897389/"
     }
    ],
-   "first_seen": "2026-11-05T07:14:51+00:00"
+   "first_seen": "2026-11-05T07:14:51+00:00",
+   "title_zh": "Friedland 旗下艾芬豪再度下调铜产量指引",
+   "summary_zh": "艾芬豪矿业再次下调 Kamoa-Kakula 明年铜产量预期。"
   },
   {
    "id": "e20f310e4138f381",
@@ -1516,7 +1644,9 @@
      "url": "https://im-mining.com/2026/11/03/omans-mdo-awards-mazoon-copper-project-mining-contract-to-chinas-hongda/"
     }
    ],
-   "first_seen": "2026-11-04T06:55:14+00:00"
+   "first_seen": "2026-11-04T06:55:14+00:00",
+   "title_zh": "阿曼 MDO 将 Mazoon 铜矿开采合同授予中国宏达",
+   "summary_zh": "阿曼国有矿业投资公司 MDO 将 Mazoon 铜项目主要开采合同授予中国宏达。"
   },
   {
    "id": "2c32121c6f2c4058",
@@ -1537,7 +1667,9 @@
      "url": "https://im-mining.com/2026/11/03/acg-metals-adds-nussir-copper-development-project-to-portfolio/"
     }
    ],
-   "first_seen": "2026-11-04T06:55:14+00:00"
+   "first_seen": "2026-11-04T06:55:14+00:00",
+   "title_zh": "ACG Metals 将 Nussir 铜项目纳入资产组合",
+   "summary_zh": "ACG Metals 同意从 Blue Moon Metals 收购 Blue Moon Norway 100% 股权，含 Nussir 项目。"
   },
   {
    "id": "46f71a4c230eb0ae",
@@ -1558,7 +1690,9 @@
      "url": "https://www.mining.com/acgs-220-million-blue-moon-deal-creates-european-copper-giant/"
     }
    ],
-   "first_seen": "2026-11-04T06:55:14+00:00"
+   "first_seen": "2026-11-04T06:55:14+00:00",
+   "title_zh": "ACG 以 2.2 亿美元收购 Blue Moon，打造欧洲铜业平台",
+   "summary_zh": "公司构建南北生产网络，土耳其与挪威业务将扩大产出。"
   },
   {
    "id": "10919b89aca3f46f",
@@ -1579,7 +1713,9 @@
      "url": "https://www.mining-technology.com/news/macro-to-sell-iron-ore-project-nigeria/"
     }
    ],
-   "first_seen": "2026-11-03T07:09:59+00:00"
+   "first_seen": "2026-11-03T07:09:59+00:00",
+   "title_zh": "Macro Metals 签约出售尼日利亚铁矿项目",
+   "summary_zh": "公司签署约束性协议，出售持有 Agbaja 铁矿的子公司 KCM Mining。"
   },
   {
    "id": "f2eb7efaded28616",
@@ -1600,7 +1736,9 @@
      "url": "https://www.northernminer.com/news/rio-begins-oyu-tolgoi-copper-restart-after-rockfall/1003896401/"
     }
    ],
-   "first_seen": "2026-10-31T06:10:27+00:00"
+   "first_seen": "2026-10-31T06:10:27+00:00",
+   "title_zh": "力拓在岩崩后重启 Oyu Tolgoi 铜矿",
+   "summary_zh": "地震引发岩崩导致停产一天后，力拓逐步恢复蒙古 Oyu Tolgoi 井下作业。"
   },
   {
    "id": "764ce39d633f46ee",
@@ -1622,7 +1760,9 @@
      "url": "https://www.australianmining.com.au/aurelia-metals-hits-eight-year-cash-flow-high/"
     }
    ],
-   "first_seen": "2026-10-30T06:19:09+00:00"
+   "first_seen": "2026-10-30T06:19:09+00:00",
+   "title_zh": "Aurelia Metals 经营现金流创八年新高",
+   "summary_zh": "金、铜、锌产量上升，公司季度经营现金流为 2018 年以来最强。"
   },
   {
    "id": "606d76cebfeb3489",
@@ -1643,7 +1783,9 @@
      "url": "https://www.mining-technology.com/news/kap-cymat-scandium-aluminium-alloy-jv/"
     }
    ],
-   "first_seen": "2026-10-30T06:19:09+00:00"
+   "first_seen": "2026-10-30T06:19:09+00:00",
+   "title_zh": "KAP Minerals 与 Cymat 推进加拿大钪铝合金合资",
+   "summary_zh": "双方同意推进钪铝中间合金生产与商业化的潜在合资项目。"
   },
   {
    "id": "dde37be6c48063ad",
@@ -1664,7 +1806,9 @@
      "url": "https://im-mining.com/2026/10/29/rio-tinto-celebrates-opening-of-1-4-billion-lithium-projects-in-argentina/"
     }
    ],
-   "first_seen": "2026-10-30T06:19:09+00:00"
+   "first_seen": "2026-10-30T06:19:09+00:00",
+   "title_zh": "力拓庆祝阿根廷 14 亿美元锂项目投产",
+   "summary_zh": "阿根廷总统米莱与卡塔马卡省长出席，标志力拓在阿根廷锂业务进入新阶段。"
   },
   {
    "id": "8c3e4b1e6b043fd2",
@@ -1685,7 +1829,9 @@
      "url": "https://www.internationaltin.org/solidcore-approves-syrymbet-construction/?utm_source=rss&utm_medium=rss&utm_campaign=solidcore-approves-syrymbet-construction"
     }
    ],
-   "first_seen": "2026-10-30T06:19:09+00:00"
+   "first_seen": "2026-10-30T06:19:09+00:00",
+   "title_zh": "Solidcore 批准 Syrymbet 锡矿建设",
+   "summary_zh": "哈萨克金矿商 Solidcore Resources 批准年产能 6,000 吨的 Syrymbet 锡矿建设。"
   },
   {
    "id": "15aae1408d412d5f",
@@ -1706,7 +1852,9 @@
      "url": "https://www.mining-technology.com/news/centaurus-jaguar-offtake-deals-glencore-cngr/"
     }
    ],
-   "first_seen": "2026-10-29T06:19:41+00:00"
+   "first_seen": "2026-10-29T06:19:41+00:00",
+   "title_zh": "Centaurus 与嘉能可、中伟签署 Jaguar 承购协议",
+   "summary_zh": "Centaurus Metals 签署约束性承购协议，并获得 4,000 万美元战略股权投资。"
   },
   {
    "id": "93f2d745b7610cb4",
@@ -1727,7 +1875,9 @@
      "url": "https://www.mining.com/codelco-relocates-74-of-workers-as-andes-norte-remains-halted/"
     }
    ],
-   "first_seen": "2026-10-29T06:19:41+00:00"
+   "first_seen": "2026-10-29T06:19:41+00:00",
+   "title_zh": "Codelco 转移 74% 人员，Andes Norte 仍停工",
+   "summary_zh": "智利国家铜业面临地震风险、承包商安全与扩建延期等多重审查。"
   },
   {
    "id": "7f2c9a7808bf1f1a",
@@ -1748,7 +1898,9 @@
      "url": "https://www.australianmining.com.au/pls-delivers-record-pilgangoora-lithium-production/"
     }
    ],
-   "first_seen": "2026-10-28T06:10:03+00:00"
+   "first_seen": "2026-10-28T06:10:03+00:00",
+   "title_zh": "PLS 的 Pilgangoora 锂产量创纪录",
+   "summary_zh": "西澳 Pilgangoora 9 月季度锂辉石精矿产量 267,600 吨，创历史新高。"
   },
   {
    "id": "af26873f55e66ed5",
@@ -1769,7 +1921,9 @@
      "url": "https://www.mining-technology.com/news/kefi-jv-approves-jibal-qutman-project/"
     }
    ],
-   "first_seen": "2026-10-28T06:10:03+00:00"
+   "first_seen": "2026-10-28T06:10:03+00:00",
+   "title_zh": "KEFI 合资公司有条件批准 Jibal Qutman 金项目",
+   "summary_zh": "KEFI 与沙特合资的 GMCO 有条件批准 Jibal Qutman 金矿项目。"
   },
   {
    "id": "ccf1ce43c4d75de7",
@@ -1790,7 +1944,9 @@
      "url": "https://www.northernminer.com/news/codelco-copper-mine-blockade-adds-to-supply-concerns/1003896154/"
     }
    ],
-   "first_seen": "2026-10-28T06:10:03+00:00"
+   "first_seen": "2026-10-28T06:10:03+00:00",
+   "title_zh": "Codelco 铜矿遭封路，供应担忧升温",
+   "summary_zh": "智利 Ministro Hales 铜矿工人封堵矿区通道约六小时。"
   },
   {
    "id": "afb7f384f66b3e4c",
@@ -1812,7 +1968,9 @@
      "url": "https://www.australianmining.com.au/first-of-its-kind-pilbara-power-play-brings-fortescue-and-pls-together/"
     }
    ],
-   "first_seen": "2026-10-28T06:10:03+00:00"
+   "first_seen": "2026-10-28T06:10:03+00:00",
+   "title_zh": "皮尔巴拉首例电力合作连接 Fortescue 与 PLS",
+   "summary_zh": "PLS 为 Pilgangoora 二期取得每年至少 325 吉瓦时电力，满足 P2000 项目用电。"
   },
   {
    "id": "e006a422a8e75a54",
@@ -1833,7 +1991,9 @@
      "url": "https://www.mining-technology.com/news/rio-tinto-lcl-farm-in-liamu-project/"
     }
    ],
-   "first_seen": "2026-10-28T06:10:03+00:00"
+   "first_seen": "2026-10-28T06:10:03+00:00",
+   "title_zh": "力拓与 LCL 就巴新 Liamu 铜金项目达成入股协议",
+   "summary_zh": "力拓签署约束性入股与合资协议，最高可取得 80% 权益。"
   },
   {
    "id": "6e07fd6823fd195f",
@@ -3124,7 +3284,7 @@
   }
  ],
  "zh_coverage": {
-  "translated": 59,
+  "translated": 139,
   "total": 139
  }
 }
