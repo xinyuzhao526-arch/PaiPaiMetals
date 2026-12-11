@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-10T14:43:45+00:00",
+ "generated_at": "2026-12-11T15:34:08+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
    "source": "mining-technology",
    "ok": true,
    "items": 10,
-   "matched_metal": 2,
-   "dropped_screen": 2,
-   "new": 0
+   "matched_metal": 4,
+   "dropped_screen": 3,
+   "new": 1
   },
   {
    "source": "northernminer",
    "ok": true,
    "items": 20,
-   "matched_metal": 2,
-   "dropped_screen": 2,
+   "matched_metal": 5,
+   "dropped_screen": 5,
    "new": 0
   },
   {
@@ -23,23 +23,23 @@
    "ok": true,
    "items": 5,
    "matched_metal": 2,
-   "dropped_screen": 2,
-   "new": 0
+   "dropped_screen": 1,
+   "new": 1
   },
   {
    "source": "im-mining",
    "ok": true,
    "items": 12,
-   "matched_metal": 3,
+   "matched_metal": 2,
    "dropped_screen": 2,
-   "new": 1
+   "new": 0
   },
   {
    "source": "mining.com",
    "ok": true,
    "items": 36,
-   "matched_metal": 14,
-   "dropped_screen": 12,
+   "matched_metal": 13,
+   "dropped_screen": 11,
    "new": 1
   },
   {
@@ -51,10 +51,73 @@
    "new": 0
   }
  ],
- "count": 141,
+ "count": 144,
  "pending": 0,
- "auto": 140,
+ "auto": 143,
  "events": [
+  {
+   "id": "7cb2b61d8b25d163",
+   "when": "2026-12-11",
+   "d": "2026-12-11",
+   "metals": [
+    "Li"
+   ],
+   "title": "Solara agrees acquisition of Moonlit Resources",
+   "desc": "Solara Minerals has agreed to buy 100% of US-domiciled Moonlit Resources, gaining ownership of hard-rock lithium exploration projects in Colorado and New Mexico, US. The post Solara agrees acquisition of Moonlit Resource",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining-technology",
+   "links": [
+    {
+     "label": "mining-technology 原文",
+     "url": "https://www.mining-technology.com/news/solara-agrees-acquisition-moonlit-resources/"
+    }
+   ],
+   "first_seen": "2026-12-11T15:34:08+00:00"
+  },
+  {
+   "id": "42f2442d70fd809b",
+   "when": "2026-12-11",
+   "d": "2026-12-11",
+   "metals": [
+    "Li"
+   ],
+   "title": "Titan’s Global Lithium Resources bid clears major hurdle",
+   "desc": "Image: Mongkolchon/stock.adobe.com Titan Australia Mining’s proposed takeover of Global Lithium Resources has cleared its foreign investment condition, bringing the deal a step closer to a shareholder vote. Global Lithiu",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "australianmining",
+   "links": [
+    {
+     "label": "australianmining 原文",
+     "url": "https://www.australianmining.com.au/titans-global-lithium-resources-bid-clears-major-hurdle/"
+    }
+   ],
+   "first_seen": "2026-12-11T15:34:08+00:00"
+  },
+  {
+   "id": "62ffdf6c0cd550d2",
+   "when": "2026-12-11",
+   "d": "2026-12-11",
+   "metals": [
+    "Ni"
+   ],
+   "title": "Glencore sells New Caledonia nickel stake for just $1",
+   "desc": "The Swiss mining giant also wiped out $16 billion in debt as local partner SMSP seeks to revive the idled Koniambo operation.",
+   "tag": "供给扰动",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining.com",
+   "links": [
+    {
+     "label": "mining.com 原文",
+     "url": "https://www.mining.com/glencore-sells-new-caledonia-nickel-stake-for-just-1/"
+    }
+   ],
+   "first_seen": "2026-12-11T15:34:08+00:00"
+  },
   {
    "id": "72d6ed51c7d5feda",
    "when": "2026-12-09",
@@ -3327,6 +3390,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 141
+  "total": 144
  }
 }
