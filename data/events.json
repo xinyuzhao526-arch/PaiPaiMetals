@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-11T15:34:08+00:00",
+ "generated_at": "2026-12-12T14:59:17+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
    "source": "mining-technology",
    "ok": true,
    "items": 10,
-   "matched_metal": 4,
+   "matched_metal": 5,
    "dropped_screen": 3,
    "new": 1
   },
@@ -24,7 +24,7 @@
    "items": 5,
    "matched_metal": 2,
    "dropped_screen": 1,
-   "new": 1
+   "new": 0
   },
   {
    "source": "im-mining",
@@ -38,9 +38,9 @@
    "source": "mining.com",
    "ok": true,
    "items": 36,
-   "matched_metal": 13,
-   "dropped_screen": 11,
-   "new": 1
+   "matched_metal": 14,
+   "dropped_screen": 12,
+   "new": 0
   },
   {
    "source": "ita",
@@ -51,10 +51,31 @@
    "new": 0
   }
  ],
- "count": 144,
+ "count": 145,
  "pending": 0,
- "auto": 143,
+ "auto": 144,
  "events": [
+  {
+   "id": "0f2075db55163b22",
+   "when": "2026-12-11",
+   "d": "2026-12-11",
+   "metals": [
+    "Li"
+   ],
+   "title": "POSCO acquires 30% stake in MinRes lithium venture",
+   "desc": "Mineral Resources (MinRes) has completed a $765m deal under which POSCO acquired a 30% stake in LithCo, which holds MinRes interests in two lithium operations. The post POSCO acquires 30% stake in MinRes lithium venture ",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining-technology",
+   "links": [
+    {
+     "label": "mining-technology 原文",
+     "url": "https://www.mining-technology.com/news/posco-30-stake-minres-lithium-venture/"
+    }
+   ],
+   "first_seen": "2026-12-12T14:59:17+00:00"
+  },
   {
    "id": "7cb2b61d8b25d163",
    "when": "2026-12-11",
@@ -3390,6 +3411,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 144
+  "total": 145
  }
 }
