@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:59:17+00:00",
+ "generated_at": "2026-12-13T13:43:31+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
@@ -8,7 +8,7 @@
    "items": 10,
    "matched_metal": 5,
    "dropped_screen": 3,
-   "new": 1
+   "new": 0
   },
   {
    "source": "northernminer",
