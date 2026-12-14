@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:43:31+00:00",
+ "generated_at": "2026-12-14T14:42:22+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
@@ -7,8 +7,8 @@
    "ok": true,
    "items": 10,
    "matched_metal": 5,
-   "dropped_screen": 3,
-   "new": 0
+   "dropped_screen": 2,
+   "new": 1
   },
   {
    "source": "northernminer",
@@ -22,7 +22,7 @@
    "source": "australianmining",
    "ok": true,
    "items": 5,
-   "matched_metal": 2,
+   "matched_metal": 1,
    "dropped_screen": 1,
    "new": 0
   },
@@ -51,10 +51,31 @@
    "new": 0
   }
  ],
- "count": 145,
+ "count": 146,
  "pending": 0,
- "auto": 144,
+ "auto": 145,
  "events": [
+  {
+   "id": "1109d89db465dc9f",
+   "when": "2026-12-14",
+   "d": "2026-12-14",
+   "metals": [
+    "Cu"
+   ],
+   "title": "Sky Gold buys Switchback silver-copper property",
+   "desc": "Sky Gold has acquired a 100% interest in the Switchback silver-copper property, located about 55km east of Terrace, British Columbia, Canada. The post Sky Gold buys Switchback silver-copper property appeared first on Min",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining-technology",
+   "links": [
+    {
+     "label": "mining-technology 原文",
+     "url": "https://www.mining-technology.com/news/sky-gold-buys-switchback-property/"
+    }
+   ],
+   "first_seen": "2026-12-14T14:42:22+00:00"
+  },
   {
    "id": "0f2075db55163b22",
    "when": "2026-12-11",
@@ -3411,6 +3432,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 145
+  "total": 146
  }
 }
