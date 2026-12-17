@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-16T11:52:02+00:00",
+ "generated_at": "2026-12-17T06:21:58+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
    "source": "mining-technology",
    "ok": true,
    "items": 10,
-   "matched_metal": 1,
-   "dropped_screen": 1,
+   "matched_metal": 3,
+   "dropped_screen": 3,
    "new": 0
   },
   {
    "source": "northernminer",
    "ok": true,
    "items": 20,
-   "matched_metal": 8,
+   "matched_metal": 7,
    "dropped_screen": 6,
-   "new": 0
+   "new": 1
   },
   {
    "source": "australianmining",
    "ok": true,
    "items": 5,
-   "matched_metal": 0,
-   "dropped_screen": 0,
+   "matched_metal": 3,
+   "dropped_screen": 3,
    "new": 0
   },
   {
@@ -39,22 +39,82 @@
    "ok": true,
    "items": 36,
    "matched_metal": 11,
-   "dropped_screen": 9,
-   "new": 0
+   "dropped_screen": 7,
+   "new": 2
   },
   {
    "source": "ita",
-   "ok": true,
-   "items": 10,
-   "matched_metal": 6,
-   "dropped_screen": 5,
-   "new": 0
+   "ok": false,
+   "error": "HTTP Error 415: Unsupported Media Type"
   }
  ],
- "count": 149,
+ "count": 152,
  "pending": 0,
- "auto": 148,
+ "auto": 151,
  "events": [
+  {
+   "id": "66ea2cd0aa9690e3",
+   "when": "2026-12-16",
+   "d": "2026-12-16",
+   "metals": [
+    "Li"
+   ],
+   "title": "Zimbabwe weighs delay to lithium export ban",
+   "desc": "Zimbabwe has agreed to discuss a lithium miners’ request for about nine more months to build processing plants before a ban on concentrate exports takes... The post Zimbabwe weighs delay to lithium export ban appeared fi",
+   "tag": "政策/监管",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/1003903559/"
+    }
+   ],
+   "first_seen": "2026-12-17T06:21:58+00:00"
+  },
+  {
+   "id": "6607f8d3299620c9",
+   "when": "2026-12-16",
+   "d": "2026-12-16",
+   "metals": [
+    "Cu"
+   ],
+   "title": "Op-Ed: Copper miners risk overpaying in the race for growth",
+   "desc": "A mine can be worth building even if the return on buying and developing it falls short of the board’s initial forecast.",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining.com",
+   "links": [
+    {
+     "label": "mining.com 原文",
+     "url": "https://www.mining.com/op-ed-copper-miners-risk-overpaying-in-the-race-for-growth/"
+    }
+   ],
+   "first_seen": "2026-12-17T06:21:58+00:00"
+  },
+  {
+   "id": "e953d5a7a7df9608",
+   "when": "2026-12-16",
+   "d": "2026-12-16",
+   "metals": [
+    "Al"
+   ],
+   "title": "Rio Tinto, Hindalco tie up for Indian aluminum smelter expansion",
+   "desc": "The proposed joint venture would more than double the annual capacity at Mahan in central India to about 746,000 tonnes.",
+   "tag": "扩产",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining.com",
+   "links": [
+    {
+     "label": "mining.com 原文",
+     "url": "https://www.mining.com/rio-tinto-hindalco-tie-up-for-indian-aluminum-smelter-expansion/"
+    }
+   ],
+   "first_seen": "2026-12-17T06:21:58+00:00"
+  },
   {
    "id": "474997efb23ae61b",
    "when": "2026-12-14",
@@ -3495,6 +3555,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 149
+  "total": 152
  }
 }
