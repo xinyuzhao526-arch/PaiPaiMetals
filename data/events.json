@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T05:44:57+00:00",
+ "generated_at": "2026-12-19T05:35:18+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
    "source": "mining-technology",
    "ok": true,
    "items": 10,
-   "matched_metal": 4,
+   "matched_metal": 5,
    "dropped_screen": 3,
    "new": 1
   },
@@ -14,9 +14,9 @@
    "source": "northernminer",
    "ok": true,
    "items": 20,
-   "matched_metal": 7,
-   "dropped_screen": 4,
-   "new": 2
+   "matched_metal": 5,
+   "dropped_screen": 2,
+   "new": 1
   },
   {
    "source": "australianmining",
@@ -30,17 +30,17 @@
    "source": "im-mining",
    "ok": true,
    "items": 12,
-   "matched_metal": 2,
-   "dropped_screen": 1,
-   "new": 1
+   "matched_metal": 3,
+   "dropped_screen": 2,
+   "new": 0
   },
   {
    "source": "mining.com",
    "ok": true,
    "items": 36,
-   "matched_metal": 17,
-   "dropped_screen": 10,
-   "new": 3
+   "matched_metal": 15,
+   "dropped_screen": 8,
+   "new": 0
   },
   {
    "source": "ita",
@@ -51,10 +51,52 @@
    "new": 0
   }
  ],
- "count": 159,
+ "count": 161,
  "pending": 0,
- "auto": 158,
+ "auto": 160,
  "events": [
+  {
+   "id": "05005c0a2f53be93",
+   "when": "2026-12-18",
+   "d": "2026-12-18",
+   "metals": [
+    "Li"
+   ],
+   "title": "LibertyStream, Mercuria sign US lithium offtake agreement",
+   "desc": "LibertyStream Infrastructure Partners has signed a multi-year take-or-pay agreement with Mercuria Energy America for US lithium carbonate produced from oilfield brine. The post LibertyStream, Mercuria sign US lithium off",
+   "tag": "长协/包销",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining-technology",
+   "links": [
+    {
+     "label": "mining-technology 原文",
+     "url": "https://www.mining-technology.com/news/libertystream-mercuria-sign-lithium-offtake-agreement/"
+    }
+   ],
+   "first_seen": "2026-12-19T05:35:18+00:00"
+  },
+  {
+   "id": "156b364a581b8224",
+   "when": "2026-12-18",
+   "d": "2026-12-18",
+   "metals": [
+    "Li"
+   ],
+   "title": "Alberta proposes two-year lithium royalty holiday",
+   "desc": "Alberta wants to attract lithium producers with a two-year royalty holiday followed by an introductory rate of 1%, well below Saskatchewan’s 3%, before climbing to... The post Alberta proposes two-year lithium royalty ho",
+   "tag": "政策/监管",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/alberta-proposes-two-year-lithium-royalty-holiday/1003903687/"
+    }
+   ],
+   "first_seen": "2026-12-19T05:35:18+00:00"
+  },
   {
    "id": "c78a1ec8de693af5",
    "when": "2026-12-17",
@@ -3706,6 +3748,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 159
+  "total": 161
  }
 }
