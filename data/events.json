@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:55:37+00:00",
+ "generated_at": "2026-12-23T06:23:55+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
@@ -7,8 +7,8 @@
    "ok": true,
    "items": 10,
    "matched_metal": 3,
-   "dropped_screen": 2,
-   "new": 1
+   "dropped_screen": 3,
+   "new": 0
   },
   {
    "source": "northernminer",
@@ -16,39 +16,87 @@
    "items": 20,
    "matched_metal": 4,
    "dropped_screen": 1,
-   "new": 2
+   "new": 1
   },
   {
    "source": "australianmining",
    "ok": true,
    "items": 5,
-   "matched_metal": 2,
-   "dropped_screen": 2,
+   "matched_metal": 1,
+   "dropped_screen": 1,
    "new": 0
   },
   {
    "source": "im-mining",
-   "ok": false,
-   "error": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "items": 12,
+   "matched_metal": 1,
+   "dropped_screen": 1,
+   "new": 0
   },
   {
    "source": "mining.com",
    "ok": true,
    "items": 36,
-   "matched_metal": 13,
-   "dropped_screen": 6,
-   "new": 0
+   "matched_metal": 14,
+   "dropped_screen": 7,
+   "new": 1
   },
   {
    "source": "ita",
-   "ok": false,
-   "error": "HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "items": 10,
+   "matched_metal": 6,
+   "dropped_screen": 5,
+   "new": 0
   }
  ],
- "count": 164,
+ "count": 166,
  "pending": 0,
- "auto": 163,
+ "auto": 165,
  "events": [
+  {
+   "id": "7ff2f1b7e878730b",
+   "when": "2026-12-22",
+   "d": "2026-12-22",
+   "metals": [
+    "Cu"
+   ],
+   "title": "Rio Tinto doubles McEwen Copper stake for $228M",
+   "desc": "Rio Tinto (NYSE, LSE, ASX: RIO) has more than doubled its stake in McEwen Copper, strengthening its backing for Argentina’s Los Azules project ahead of... The post Rio Tinto doubles McEwen Copper stake for $228M appeared",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/rio-tinto-doubles-mcewen-copper-stake-for-228m/1003903798/"
+    }
+   ],
+   "first_seen": "2026-12-23T06:23:55+00:00"
+  },
+  {
+   "id": "f9db3b97ae13fba7",
+   "when": "2026-12-22",
+   "d": "2026-12-22",
+   "metals": [
+    "Cu"
+   ],
+   "title": "Congo clears eight miners to resume copper shipments",
+   "desc": "A fuel-use review initially affected 45 companies, while a separate nationwide suspension of cobalt exports is in force.",
+   "tag": "供给扰动",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining.com",
+   "links": [
+    {
+     "label": "mining.com 原文",
+     "url": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments/"
+    }
+   ],
+   "first_seen": "2026-12-23T06:23:55+00:00"
+  },
   {
    "id": "f9ba0d5c3dc2233b",
    "when": "2026-12-21",
@@ -3805,6 +3853,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 164
+  "total": 166
  }
 }
