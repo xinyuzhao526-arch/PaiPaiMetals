@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T06:23:55+00:00",
+ "generated_at": "2026-12-24T06:33:09+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
    "source": "mining-technology",
    "ok": true,
    "items": 10,
-   "matched_metal": 3,
-   "dropped_screen": 3,
+   "matched_metal": 1,
+   "dropped_screen": 1,
    "new": 0
   },
   {
@@ -30,17 +30,17 @@
    "source": "im-mining",
    "ok": true,
    "items": 12,
-   "matched_metal": 1,
-   "dropped_screen": 1,
+   "matched_metal": 2,
+   "dropped_screen": 2,
    "new": 0
   },
   {
    "source": "mining.com",
    "ok": true,
    "items": 36,
-   "matched_metal": 14,
-   "dropped_screen": 7,
-   "new": 1
+   "matched_metal": 11,
+   "dropped_screen": 5,
+   "new": 0
   },
   {
    "source": "ita",
@@ -51,10 +51,31 @@
    "new": 0
   }
  ],
- "count": 166,
+ "count": 167,
  "pending": 0,
- "auto": 165,
+ "auto": 166,
  "events": [
+  {
+   "id": "016435a95f95a05c",
+   "when": "2026-12-23",
+   "d": "2026-12-23",
+   "metals": [
+    "Cu"
+   ],
+   "title": "Gunnison Copper sets Arizona development targets",
+   "desc": "Gunnison Copper (TSX: GCU; NYSE-A: GUNN) plans to update the resource estimate for its namesake Arizona project and expand testing of a novel copper processing... The post Gunnison Copper sets Arizona development targets",
+   "tag": "扩产",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/gunnison-copper-sets-arizona-development-targets/1003903840/"
+    }
+   ],
+   "first_seen": "2026-12-24T06:33:09+00:00"
+  },
   {
    "id": "7ff2f1b7e878730b",
    "when": "2026-12-22",
@@ -3853,6 +3874,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 166
+  "total": 167
  }
 }
