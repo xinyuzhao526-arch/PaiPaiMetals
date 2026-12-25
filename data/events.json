@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-24T06:33:09+00:00",
+ "generated_at": "2026-12-25T06:43:46+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
    "source": "mining-technology",
    "ok": true,
    "items": 10,
-   "matched_metal": 1,
+   "matched_metal": 2,
    "dropped_screen": 1,
-   "new": 0
+   "new": 1
   },
   {
    "source": "northernminer",
    "ok": true,
    "items": 20,
-   "matched_metal": 4,
+   "matched_metal": 6,
    "dropped_screen": 1,
-   "new": 1
+   "new": 2
   },
   {
    "source": "australianmining",
@@ -38,8 +38,8 @@
    "source": "mining.com",
    "ok": true,
    "items": 36,
-   "matched_metal": 11,
-   "dropped_screen": 5,
+   "matched_metal": 12,
+   "dropped_screen": 6,
    "new": 0
   },
   {
@@ -51,10 +51,73 @@
    "new": 0
   }
  ],
- "count": 167,
+ "count": 170,
  "pending": 0,
- "auto": 166,
+ "auto": 169,
  "events": [
+  {
+   "id": "39bdd927b61256ef",
+   "when": "2026-12-24",
+   "d": "2026-12-24",
+   "metals": [
+    "Cu"
+   ],
+   "title": "Talisman Metals signs LoI to acquire Tichka project in Morocco",
+   "desc": "Talisman Metals has signed a letter of intent (LoI) to acquire the Tichka copper-gold-silver project in Morocco. The post Talisman Metals signs LoI to acquire Tichka project in Morocco appeared first on Mining Technology",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining-technology",
+   "links": [
+    {
+     "label": "mining-technology 原文",
+     "url": "https://www.mining-technology.com/news/talisman-metals-signs-loi-to-acquire-tichka-project-in-morocco/"
+    }
+   ],
+   "first_seen": "2026-12-25T06:43:46+00:00"
+  },
+  {
+   "id": "eb17259b717bd44f",
+   "when": "2026-12-24",
+   "d": "2026-12-24",
+   "metals": [
+    "Ni"
+   ],
+   "title": "China’s Huayou eyes $322M Andrada takeover",
+   "desc": "China’s Zhejiang Huayou Cobalt (SSE: 603799) is in advanced talks to acquire Andrada Mining (LSE: ATM; US-OTC: ATMTF) for $322 million (C$463 million) in a... The post China’s Huayou eyes $322M Andrada takeover appeared ",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/chinas-huayou-eyes-322m-andrada-takeover/1003903892/"
+    }
+   ],
+   "first_seen": "2026-12-25T06:43:46+00:00"
+  },
+  {
+   "id": "86a6e3e8d9239d91",
+   "when": "2026-12-24",
+   "d": "2026-12-24",
+   "metals": [
+    "Cu"
+   ],
+   "title": "Anglo extends Los Bronces halt for 15 business days",
+   "desc": "Anglo American (LSE: AAL) said Thursday it would keep its Los Bronces copper mine in Chile shut for 15 business days from Dec. 24 as... The post Anglo extends Los Bronces halt for 15 business days appeared first on The N",
+   "tag": "供给扰动",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/anglo-extends-los-bronces-halt-for-15-business-days/1003903895/"
+    }
+   ],
+   "first_seen": "2026-12-25T06:43:46+00:00"
+  },
   {
    "id": "016435a95f95a05c",
    "when": "2026-12-23",
@@ -3874,6 +3937,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 167
+  "total": 170
  }
 }
