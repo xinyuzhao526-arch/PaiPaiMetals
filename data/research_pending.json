@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T06:25:51",
+ "generated_at": "2026-12-28T07:28:22",
  "window_days": 45,
- "count": 15,
+ "count": 18,
  "report": {
   "track_rows": 154,
   "stale": {
@@ -180,6 +180,130 @@
     "Roy Hill"
    ],
    "reason": "Fe 有 2/15 行产量口径超过 270 天未更新，最早到 2025-06-30；需按最新季报/年报核定后改数"
+  },
+  {
+   "id": "chg-75014288cf",
+   "kind": "changes_draft",
+   "metal": "Cu",
+   "section": "CHANGES",
+   "target": "Anglo extends Los Bronces halt for 15 business days",
+   "suggested": null,
+   "period": "2026-12-24",
+   "source": "northernminer",
+   "url": "https://www.northernminer.com/news/anglo-extends-los-bronces-halt-for-15-business-days/1003903895/",
+   "row": {
+    "id": "auto-75014288cf",
+    "when": "2026-12",
+    "title": "Anglo extends Los Bronces halt for 15 business days",
+    "desc": "Anglo American (LSE: AAL) said Thursday it would keep its Los Bronces copper mine in Chile shut for 15 business days from Dec. 24 as... The post Anglo extends L",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（northernminer），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "northernminer 原文",
+      "url": "https://www.northernminer.com/news/anglo-extends-los-bronces-halt-for-15-business-days/1003903895/"
+     }
+    ],
+    "d": "2026-12-24"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
+  },
+  {
+   "id": "chg-b08260a8e0",
+   "kind": "changes_draft",
+   "metal": "Cu",
+   "section": "CHANGES",
+   "target": "Congo clears eight miners to resume copper shipments",
+   "suggested": null,
+   "period": "2026-12-22",
+   "source": "mining.com",
+   "url": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments/",
+   "row": {
+    "id": "auto-b08260a8e0",
+    "when": "2026-12",
+    "title": "Congo clears eight miners to resume copper shipments",
+    "desc": "A fuel-use review initially affected 45 companies, while a separate nationwide suspension of cobalt exports is in force.",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（mining.com），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "mining.com 原文",
+      "url": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments/"
+     }
+    ],
+    "d": "2026-12-22"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
+  },
+  {
+   "id": "chg-54b8d41f20",
+   "kind": "changes_draft",
+   "metal": "Cu",
+   "section": "CHANGES",
+   "target": "Ero Copper faces extended Brazil mine shutdown",
+   "suggested": null,
+   "period": "2026-12-21",
+   "source": "northernminer",
+   "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/",
+   "row": {
+    "id": "auto-54b8d41f20",
+    "when": "2026-12",
+    "title": "Ero Copper faces extended Brazil mine shutdown",
+    "desc": "Ero Copper (TSX: ERO; NYSE: ERO) faces a prolonged shutdown at its Tucumã mine in northern Brazil that threatens to curb production and earnings well... The pos",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（northernminer），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "northernminer 原文",
+      "url": "https://www.northernminer.com/news/ero-copper-faces-extended-brazil-mine-shutdown/1003903718/"
+     }
+    ],
+    "d": "2026-12-21"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
+  },
+  {
+   "id": "chg-7a8c5ab73a",
+   "kind": "changes_draft",
+   "metal": "Cu",
+   "section": "CHANGES",
+   "target": "Barrick invokes force majeure at Reko Diq in Pakistan",
+   "suggested": null,
+   "period": "2026-12-21",
+   "source": "northernminer",
+   "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/",
+   "row": {
+    "id": "auto-7a8c5ab73a",
+    "when": "2026-12",
+    "title": "Barrick invokes force majeure at Reko Diq in Pakistan",
+    "desc": "Barrick Mining (TSX: ABX; NYSE: B) has invoked force majeure at its Reko Diq copper-gold project in southwestern Pakistan following a deadly militant attack thi",
+    "tag": "供给扰动",
+    "status": "pend",
+    "detail": "媒体口径（northernminer），数值未并入榜单/追踪，确认后补 detail",
+    "links": [
+     {
+      "label": "northernminer 原文",
+      "url": "https://www.northernminer.com/news/barrick-invokes-force-majeure-at-reko-diq-in-pakistan/1003903731/"
+     }
+    ],
+    "d": "2026-12-21"
+   },
+   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
+   "grounded": true,
+   "ground_missing": [],
+   "ground_notes": []
   },
   {
    "id": "chg-0f44b009ed",
@@ -394,37 +518,6 @@
      }
     ],
     "d": "2026-11-13"
-   },
-   "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
-   "grounded": true,
-   "ground_missing": [],
-   "ground_notes": []
-  },
-  {
-   "id": "chg-c0bec248e5",
-   "kind": "changes_draft",
-   "metal": "Cu",
-   "section": "CHANGES",
-   "target": "Codelco 董事长：需更多合作方以止住铜产量下滑",
-   "suggested": null,
-   "period": "2026-11-09",
-   "source": "northernminer",
-   "url": "https://www.northernminer.com/news/codelco-needs-partners-to-halt-copper-decline-chair/1003897573/",
-   "row": {
-    "id": "auto-c0bec248e5",
-    "when": "2026-11",
-    "title": "Codelco 董事长：需更多合作方以止住铜产量下滑",
-    "desc": "Codelco 董事长 Bernardo Fontaine 对圣地亚哥电台表示，公司需要与私营矿企开展更多合作，才能扭转铜产量下滑。",
-    "tag": "供给扰动",
-    "status": "pend",
-    "detail": "媒体口径（northernminer），数值未并入榜单/追踪，确认后补 detail",
-    "links": [
-     {
-      "label": "northernminer 原文",
-      "url": "https://www.northernminer.com/news/codelco-needs-partners-to-halt-copper-decline-chair/1003897573/"
-     }
-    ],
-    "d": "2026-11-09"
    },
    "reason": "强信号供给事件，建议人工确认后并入重大供给事件时间轴",
    "grounded": true,
