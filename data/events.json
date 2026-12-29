@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T07:11:55+00:00",
+ "generated_at": "2026-12-29T07:32:28+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
    "source": "mining-technology",
    "ok": true,
    "items": 10,
-   "matched_metal": 2,
-   "dropped_screen": 1,
+   "matched_metal": 1,
+   "dropped_screen": 0,
    "new": 0
   },
   {
@@ -15,7 +15,7 @@
    "ok": true,
    "items": 20,
    "matched_metal": 5,
-   "dropped_screen": 1,
+   "dropped_screen": 2,
    "new": 0
   },
   {
@@ -38,9 +38,9 @@
    "source": "mining.com",
    "ok": true,
    "items": 36,
-   "matched_metal": 12,
-   "dropped_screen": 6,
-   "new": 0
+   "matched_metal": 13,
+   "dropped_screen": 7,
+   "new": 1
   },
   {
    "source": "ita",
@@ -51,10 +51,31 @@
    "new": 0
   }
  ],
- "count": 170,
+ "count": 171,
  "pending": 0,
- "auto": 169,
+ "auto": 170,
  "events": [
+  {
+   "id": "37adea07393d6022",
+   "when": "2026-12-28",
+   "d": "2026-12-28",
+   "metals": [
+    "Ni"
+   ],
+   "title": "Sherritt shares nearly double after US strikes Cuba",
+   "desc": "The Canadian miner’s Moa nickel and cobalt venture has been idle for months under US sanctions, and Toronto trading only reopens on Tuesday.",
+   "tag": "供给扰动",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining.com",
+   "links": [
+    {
+     "label": "mining.com 原文",
+     "url": "https://www.mining.com/sherritt-shares-nearly-double-after-us-strikes-cuba/"
+    }
+   ],
+   "first_seen": "2026-12-29T07:32:28+00:00"
+  },
   {
    "id": "39bdd927b61256ef",
    "when": "2026-12-24",
@@ -3937,6 +3958,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 170
+  "total": 171
  }
 }
