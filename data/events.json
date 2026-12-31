@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-30T06:58:42+00:00",
+ "generated_at": "2026-12-31T07:02:58+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
    "source": "mining-technology",
    "ok": true,
    "items": 10,
-   "matched_metal": 2,
-   "dropped_screen": 1,
+   "matched_metal": 3,
+   "dropped_screen": 2,
    "new": 0
   },
   {
    "source": "northernminer",
    "ok": true,
    "items": 20,
-   "matched_metal": 6,
-   "dropped_screen": 2,
-   "new": 1
+   "matched_metal": 8,
+   "dropped_screen": 3,
+   "new": 2
   },
   {
    "source": "australianmining",
@@ -38,9 +38,9 @@
    "source": "mining.com",
    "ok": true,
    "items": 36,
-   "matched_metal": 13,
-   "dropped_screen": 7,
-   "new": 0
+   "matched_metal": 14,
+   "dropped_screen": 8,
+   "new": 1
   },
   {
    "source": "ita",
@@ -51,10 +51,73 @@
    "new": 0
   }
  ],
- "count": 172,
+ "count": 175,
  "pending": 0,
- "auto": 171,
+ "auto": 174,
  "events": [
+  {
+   "id": "bbf7a0c0ea2a795a",
+   "when": "2026-12-31",
+   "d": "2026-12-31",
+   "metals": [
+    "Cu"
+   ],
+   "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+   "desc": "Freeport-McMoRan and Southern Copper surge in overnight trading as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US.",
+   "tag": "政策/监管",
+   "status": "auto",
+   "src_level": "media",
+   "src": "mining.com",
+   "links": [
+    {
+     "label": "mining.com 原文",
+     "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/"
+    }
+   ],
+   "first_seen": "2026-12-31T07:02:58+00:00"
+  },
+  {
+   "id": "df620d5ef11c6489",
+   "when": "2026-12-30",
+   "d": "2026-12-30",
+   "metals": [
+    "PbZn"
+   ],
+   "title": "EDM jumps 80% after Nova Scotia zinc mine permit",
+   "desc": "EDM Resources (TSXV: EDM; US-OTC: EDMFF) shares have surged 80% in two trading sessions after the company received its final federal permit to restart the... The post EDM jumps 80% after Nova Scotia zinc mine permit appe",
+   "tag": "供给扰动",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/edm-jumps-80-after-nova-scotia-zinc-mine-permit/1003903933/"
+    }
+   ],
+   "first_seen": "2026-12-31T07:02:58+00:00"
+  },
+  {
+   "id": "5f79da2c52f4ed7d",
+   "when": "2026-12-30",
+   "d": "2026-12-30",
+   "metals": [
+    "Li"
+   ],
+   "title": "Core Lithium eyes 12-year Finniss underground mine",
+   "desc": "Core Lithium (ASX: CXO) is seeking to triple the permitted mine life of its BP33 underground lithium development in Australia’s Northern Territory following the restart... The post Core Lithium eyes 12-year Finniss under",
+   "tag": "供给扰动",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/core-lithium-eyes-12-year-finniss-underground-mine/1003903938/"
+    }
+   ],
+   "first_seen": "2026-12-31T07:02:58+00:00"
+  },
   {
    "id": "0d7b022560d2b0b4",
    "when": "2026-12-29",
@@ -3979,6 +4042,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 172
+  "total": 175
  }
 }
