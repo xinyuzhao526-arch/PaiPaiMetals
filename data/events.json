@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T07:02:58+00:00",
+ "generated_at": "2027-01-01T07:27:03+00:00",
  "note": "自动抓取的供给事件池。status=auto 为按事件类型白名单自动入库的公开媒体来源条目，无需人工确认；status=ok 为已回溯一手来源或经人工核定的条目。",
  "sources": [
   {
    "source": "mining-technology",
    "ok": true,
    "items": 10,
-   "matched_metal": 3,
-   "dropped_screen": 2,
+   "matched_metal": 4,
+   "dropped_screen": 3,
    "new": 0
   },
   {
@@ -15,8 +15,8 @@
    "ok": true,
    "items": 20,
    "matched_metal": 8,
-   "dropped_screen": 3,
-   "new": 2
+   "dropped_screen": 2,
+   "new": 1
   },
   {
    "source": "australianmining",
@@ -30,17 +30,17 @@
    "source": "im-mining",
    "ok": true,
    "items": 12,
-   "matched_metal": 2,
+   "matched_metal": 3,
    "dropped_screen": 2,
-   "new": 0
+   "new": 1
   },
   {
    "source": "mining.com",
    "ok": true,
    "items": 36,
-   "matched_metal": 14,
+   "matched_metal": 12,
    "dropped_screen": 8,
-   "new": 1
+   "new": 0
   },
   {
    "source": "ita",
@@ -51,10 +51,52 @@
    "new": 0
   }
  ],
- "count": 175,
+ "count": 177,
  "pending": 0,
- "auto": 174,
+ "auto": 176,
  "events": [
+  {
+   "id": "37339a98876ad486",
+   "when": "2026-12-31",
+   "d": "2026-12-31",
+   "metals": [
+    "PbZn"
+   ],
+   "title": "Teck taps Turkish mine for germanium supply",
+   "desc": "Teck Resources (TSX: TECK.A, TECK.B; NYSE: TECK) has signed a three-year offtake agreement for germanium-bearing zinc material from a mine in Turkey as the Canadian... The post Teck taps Turkish mine for germanium supply",
+   "tag": "长协/包销",
+   "status": "auto",
+   "src_level": "media",
+   "src": "northernminer",
+   "links": [
+    {
+     "label": "northernminer 原文",
+     "url": "https://www.northernminer.com/news/teck-taps-turkish-mine-for-germanium-supply/1003903949/"
+    }
+   ],
+   "first_seen": "2027-01-01T07:27:03+00:00"
+  },
+  {
+   "id": "37c3582b9886d3f4",
+   "when": "2026-12-31",
+   "d": "2026-12-31",
+   "metals": [
+    "Cu"
+   ],
+   "title": "ACG granted permit for Nussir copper mine portal & underground access tunnels",
+   "desc": "On December 2, ACG Metals Ltd announced the completion of the acquisition by its wholly-owned subsidiary, ACG Holdco 3 Limited, of 100% of Blue Moon Norway AS from Blue Moon Metals Inc in return for US$220 million in new",
+   "tag": "并购/股权",
+   "status": "auto",
+   "src_level": "media",
+   "src": "im-mining",
+   "links": [
+    {
+     "label": "im-mining 原文",
+     "url": "https://im-mining.com/2026/12/31/acg-granted-permit-for-nussir-copper-mine-portal-underground-access-tunnels/"
+    }
+   ],
+   "first_seen": "2027-01-01T07:27:03+00:00"
+  },
   {
    "id": "bbf7a0c0ea2a795a",
    "when": "2026-12-31",
@@ -4042,6 +4084,6 @@
  ],
  "zh_coverage": {
   "translated": 139,
-  "total": 175
+  "total": 177
  }
 }
